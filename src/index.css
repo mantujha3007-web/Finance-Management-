@@ -1,0 +1,133 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+
+:root {
+  /* Colors */
+  --jm-dark-blue: #2E3A8C;
+  --jm-light-blue: #4A5FD9;
+  --jm-navy: #1A2254;
+  --white: #FFFFFF;
+  --light-gray: #F5F7FA;
+  --dark-gray: #4A4A4A;
+  --black: #1A1A1A;
+
+  /* Typography */
+  --font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-bold: 700;
+  --font-semibold: 600;
+  --font-regular: 400;
+  --font-light: 300;
+
+  /* Font Sizes */
+  --text-h1: 2rem;       /* 32px */
+  --text-h2: 1.5rem;     /* 24px */
+  --text-h3: 1.25rem;    /* 20px */
+  --text-body: 1rem;     /* 16px */
+  --text-small: 0.875rem;/* 14px */
+  --text-caption: 0.75rem;/* 12px */
+
+  /* UI Elements */
+  --border-radius-btn: 8px;
+  --border-radius-card: 12px;
+  --border-radius-input: 8px;
+  --shadow-card: 0 2px 8px rgba(0, 0, 0, 0.08);
+  --border-input: 1px solid #E0E0E0;
+}
+
+body {
+  font-family: var(--font-family);
+  background-color: var(--light-gray);
+  color: var(--black);
+  margin: 0;
+  padding: 0;
+  line-height: 1.5;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  line-height: 1.2;
+  margin-top: 0;
+  color: var(--black);
+}
+
+h1 { font-size: var(--text-h1); font-weight: var(--font-bold); }
+h2 { font-size: var(--text-h2); font-weight: var(--font-bold); }
+h3 { font-size: var(--text-h3); font-weight: var(--font-semibold); }
+p { font-size: var(--text-body); color: var(--dark-gray); }
+small { font-size: var(--text-small); }
+.caption { font-size: var(--text-caption); }
+
+/* Buttons */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.5rem 1rem;
+  font-size: var(--text-body);
+  font-weight: var(--font-semibold);
+  border-radius: var(--border-radius-btn);
+  cursor: pointer;
+  transition: background-color 0.2s, color 0.2s;
+  border: none;
+}
+
+.btn-primary {
+  background-color: var(--jm-dark-blue);
+  color: var(--white);
+}
+
+.btn-primary:hover {
+  background-color: var(--jm-light-blue);
+}
+
+.btn-secondary {
+  background-color: transparent;
+  color: var(--jm-dark-blue);
+  border: 2px solid var(--jm-dark-blue);
+}
+
+.btn-secondary:hover {
+  background-color: rgba(74, 95, 217, 0.1);
+}
+
+/* Cards */
+.card {
+  background-color: var(--white);
+  border-radius: var(--border-radius-card);
+  box-shadow: var(--shadow-card);
+  padding: 1.5rem;
+}
+
+/* Inputs */
+.input-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 1rem;
+}
+
+.input-group label {
+  font-size: var(--text-small);
+  font-weight: var(--font-semibold);
+  margin-bottom: 0.25rem;
+  color: var(--dark-gray);
+}
+
+.input-field {
+  padding: 0.5rem;
+  border: var(--border-input);
+  border-radius: var(--border-radius-input);
+  font-size: var(--text-body);
+  font-family: var(--font-family);
+  outline: none;
+  transition: border-color 0.2s;
+  color: var(--black);
+  background-color: var(--white);
+}
+
+.input-field:focus {
+  border-color: var(--jm-dark-blue);
+}
+
+/* Layout */
+.app-container {
+  display: flex;
+  min-height: 100vh;
+}

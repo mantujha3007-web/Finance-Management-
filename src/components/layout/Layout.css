@@ -1,0 +1,16 @@
+.layout-container {
+  display: flex;
+  min-height: 100vh;
+}
+
+.layout-content {
+  flex-grow: 1;
+  margin-left: 250px; /* matches sidebar width */
+  display: flex;
+  flex-direction: column;
+}
+
+.main-content {
+  padding: 2rem;
+  flex-grow: 1;
+}
